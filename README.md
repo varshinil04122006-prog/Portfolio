@@ -30,4 +30,4 @@ https://github.com/varshinil04122006-prog/Portfolio
 2. Open `index.html` in any web browser.
 
 ## Screenshot
-![Portfolio Webste](Screenshot.png)
+![Portfolio Website](Screenshot.png)
